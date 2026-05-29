@@ -1,0 +1,154 @@
+{
+  "users": [
+    {
+      "id": "40d836bd-f9d9-413e-b3d8-27bfe68aa6a0",
+      "name": "Admin Morocco Guide",
+      "email": "admin@morocco.guide",
+      "role": "admin",
+      "photoUrl": "",
+      "emailVerified": true,
+      "passwordHash": "96a990bdb8ba9541f41d4ebca8f73fb2:afb2062b171741b09775dead99a23298e74114c78fc9880b84e9db5d6a2676ab7e2942fae35d8b269cbab80abcc39aabf60a18cc9a905ea4db94b859e058f87b",
+      "createdAt": "2026-05-08T13:44:38.375Z",
+      "updatedAt": "2026-05-08T13:44:38.376Z"
+    },
+    {
+      "id": "3a3ddae4-a63c-46da-86f8-b88e89367187",
+      "name": "Salma",
+      "email": "salma@example.com",
+      "role": "visitor",
+      "photoUrl": "",
+      "emailVerified": true,
+      "passwordHash": "e1b6aac8e3dab5f384e1bd6d8ccd7a6f:fbc267a679c071597fa7a150cbedae9beaca2eb64b6f6949401119027fb9a9b3465c627b325369932f37dbacd22555a5ef5a4b7654e4c078f7952166e9e4975d",
+      "createdAt": "2026-05-08T13:44:38.482Z",
+      "updatedAt": "2026-05-08T13:44:38.482Z"
+    },
+    {
+      "id": "b4bc433f-5083-4986-9e04-41571b0752d6",
+      "name": "salma",
+      "email": "salma@gmail.com",
+      "role": "visitor",
+      "photoUrl": "http://localhost:8080/uploads/profiles/b4bc433f-5083-4986-9e04-41571b0752d6/1778255738121_18d306bc-a78e-4b63-8198-0cef2ac3bf27_Capture_d_____cran_2024-06-18_184551.png",
+      "emailVerified": false,
+      "passwordHash": "d9fd4a6dfe16f6d00be9194795c0db05:900e4077610a4302a710dc50ae3136643a9e9f7ada0ceb0ee2a4e7de59f95c532f39c2701ab3520cccadf5bf51189449046c897cd422a7b46317d490276f18c6",
+      "createdAt": "2026-05-08T15:55:19.367Z",
+      "updatedAt": "2026-05-08T15:55:38.287Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "1e6cf24410248f358bb47c6fbea44655e704223a9d61dce9cb8e619d6cf33ce0",
+      "userId": "b4bc433f-5083-4986-9e04-41571b0752d6",
+      "createdAt": "2026-05-08T15:55:19.372Z"
+    }
+  ],
+  "cities": [
+    {
+      "id": "2713ca40-31ba-49a5-ba66-06488a590315",
+      "name": "Marrakech",
+      "description": "La ville rouge et ses souks animés.",
+      "imageUrl": "https://picsum.photos/seed/marrakech/1200/800",
+      "region": "Marrakech-Safi",
+      "lat": 31.6295,
+      "lng": -7.9811,
+      "createdAt": "2026-05-08T13:44:38.482Z",
+      "updatedAt": "2026-05-08T13:44:38.482Z"
+    },
+    {
+      "id": "6c5ea10d-4758-41a5-b742-2615fc7a998e",
+      "name": "Chefchaouen",
+      "description": "La perle bleue du nord du Maroc.",
+      "imageUrl": "https://picsum.photos/seed/chefchaouen/1200/800",
+      "region": "Tanger-Tétouan-Al Hoceïma",
+      "lat": 35.1688,
+      "lng": -5.2636,
+      "createdAt": "2026-05-08T13:44:38.482Z",
+      "updatedAt": "2026-05-08T13:44:38.482Z"
+    },
+    {
+      "id": "f9c00e3e-9bc5-4d02-a4f0-9bcf8cc8d3ee",
+      "name": "Fès",
+      "description": "Ville impériale connue pour sa médina historique.",
+      "imageUrl": "https://picsum.photos/seed/fes/1200/800",
+      "region": "Fès-Meknès",
+      "lat": 34.0331,
+      "lng": -5.0003,
+      "createdAt": "2026-05-08T13:44:38.482Z",
+      "updatedAt": "2026-05-08T13:44:38.482Z"
+    },
+    {
+      "id": "a8b1fce0-593d-4fe8-aaf0-6d90b94df1b9",
+      "name": "Casablanca",
+      "description": "Le cœur économique du Maroc, entre modernité et océan.",
+      "imageUrl": "https://picsum.photos/seed/casablanca/1200/800",
+      "region": "Casablanca-Settat",
+      "lat": 33.5731,
+      "lng": -7.5898,
+      "createdAt": "2026-05-08T13:44:38.482Z",
+      "updatedAt": "2026-05-08T13:44:38.482Z"
+    }
+  ],
+  "places": [
+    {
+      "id": "bd25454d-d45f-4203-b09a-726a4fff8fab",
+      "cityId": "2713ca40-31ba-49a5-ba66-06488a590315",
+      "name": "Jemaa el-Fna",
+      "description": "Place emblématique de Marrakech, pleine de vie jour et nuit.",
+      "imageUrl": "https://picsum.photos/seed/jemaa/1200/800",
+      "lat": 31.6258,
+      "lng": -7.9892,
+      "type": "monument",
+      "rating": 4.7,
+      "createdAt": "2026-05-08T13:44:38.482Z",
+      "updatedAt": "2026-05-08T13:44:38.482Z"
+    },
+    {
+      "id": "a04ff74c-4a25-478b-8743-d236109a6e2c",
+      "cityId": "2713ca40-31ba-49a5-ba66-06488a590315",
+      "name": "Jardin Majorelle",
+      "description": "Jardin botanique et musée, très apprécié des visiteurs.",
+      "imageUrl": "https://picsum.photos/seed/majorelle/1200/800",
+      "lat": 31.6418,
+      "lng": -8.0029,
+      "type": "activite",
+      "rating": 4.8,
+      "createdAt": "2026-05-08T13:44:38.482Z",
+      "updatedAt": "2026-05-08T13:44:38.482Z"
+    },
+    {
+      "id": "dcfc80e3-dc4a-479b-90c6-8d6e4d06ff9f",
+      "cityId": "6c5ea10d-4758-41a5-b742-2615fc7a998e",
+      "name": "Kasbah de Chefchaouen",
+      "description": "Forteresse historique au cœur de la médina bleue.",
+      "imageUrl": "https://picsum.photos/seed/chefchaouen-kasbah/1200/800",
+      "lat": 35.1684,
+      "lng": -5.263,
+      "type": "monument",
+      "rating": 4.6,
+      "createdAt": "2026-05-08T13:44:38.482Z",
+      "updatedAt": "2026-05-08T13:44:38.482Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "5a4862b8-1ba2-4469-91c0-c9466ea302fa",
+      "placeId": "bd25454d-d45f-4203-b09a-726a4fff8fab",
+      "userId": "3a3ddae4-a63c-46da-86f8-b88e89367187",
+      "userName": "Salma",
+      "rating": 5,
+      "comment": "Ambiance incroyable, à voir absolument.",
+      "createdAt": "2026-05-08T13:44:38.482Z"
+    }
+  ],
+  "favorites": [
+    {
+      "userId": "3a3ddae4-a63c-46da-86f8-b88e89367187",
+      "placeId": "bd25454d-d45f-4203-b09a-726a4fff8fab",
+      "createdAt": "2026-05-08T13:44:38.482Z"
+    },
+    {
+      "userId": "3a3ddae4-a63c-46da-86f8-b88e89367187",
+      "placeId": "a04ff74c-4a25-478b-8743-d236109a6e2c",
+      "createdAt": "2026-05-08T13:44:38.482Z"
+    }
+  ]
+}

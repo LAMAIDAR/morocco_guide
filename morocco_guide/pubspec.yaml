@@ -1,0 +1,49 @@
+name: morocco_guide
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Navigation
+  go_router: ^13.0.0
+
+  # State management
+  provider: ^6.1.1
+
+  # Réseau et images
+  http: ^1.2.0
+  cached_network_image: ^3.3.1
+  url_launcher: ^6.3.0
+  image_picker: ^1.1.0
+  # Stockage local
+  shared_preferences: ^2.2.2
+
+  # Carte et GPS
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+  geolocator: ^11.0.0
+
+  # Caméra
+  camera: ^0.10.5+9
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+    
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
